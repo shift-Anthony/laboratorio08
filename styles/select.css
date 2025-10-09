@@ -1,6 +1,7 @@
-div::first-line {
+div>p{
     color: red;
 }
-.contenedor{
+p:nth-last-of-type(2){
     color: blue;
 }
+

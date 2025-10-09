@@ -1,0 +1,23 @@
+a{
+    text-decoration: none;
+    font-size: 20px;
+    padding: 1px 15px;
+    border: 7px solid transparent;
+    transition: all 0.3 ease;
+}
+a:link{
+    color: green;
+    border-color: green;
+}
+a:visited{
+    color: purple;
+    border-color:purple ;
+}
+a:hover{
+    color: red;
+    border-color: red;
+}
+a:active{
+    color: orange;
+    border-color: orange;
+}
